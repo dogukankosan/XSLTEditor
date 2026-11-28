@@ -23,6 +23,8 @@ packages/
 App.config
 appsettings.json
 appsettings.*.json
+!appsettings.example.json
+!appsettings.Development.json
 *.pubxml
 *.pubxml.user
 *.db
