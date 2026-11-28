@@ -1,0 +1,31 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.exe
+*.msi
+*.dll
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# Local config / secrets
+App.config
+appsettings.json
+appsettings.*.json
+*.pubxml
+*.pubxml.user
+*.db
+*.db-*
+*.sqlite
+*.log
