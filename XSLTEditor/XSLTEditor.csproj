@@ -201,6 +201,10 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="News.ico" />
+    <!-- Empty template DB; copied only if missing so local credentials are never overwritten -->
+    <Content Include="Database\credentials.db" Condition="!Exists('$(OutDir)Database\credentials.db')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

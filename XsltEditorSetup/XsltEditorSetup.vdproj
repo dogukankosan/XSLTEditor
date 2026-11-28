@@ -2625,7 +2625,7 @@
             }
             "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_104B9CE2882B450690A5E9B4AD195DF7"
             {
-            "SourcePath" = "8:..\\XSLTEditor\\bin\\Debug\\Database\\credentials.db"
+            "SourcePath" = "8:..\\XSLTEditor\\Database\\credentials.db"
             "TargetName" = "8:credentials.db"
             "Tag" = "8:"
             "Folder" = "8:_732326DB10304569BE193917AC7DEE53"

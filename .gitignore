@@ -28,6 +28,7 @@ appsettings.*.json
 *.pubxml
 *.pubxml.user
 *.db
+!XSLTEditor/Database/credentials.db
 *.db-*
 *.sqlite
 *.log
